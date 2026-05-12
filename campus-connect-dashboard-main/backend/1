@@ -1,0 +1,1 @@
+SELECT slug, COUNT(*) FROM \" "Announcement\ WHERE slug IS NOT NULL GROUP BY slug HAVING COUNT(*) ; 
